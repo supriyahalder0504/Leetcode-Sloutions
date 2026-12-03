@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1137-n-th-tribonacci-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1137-n-th-tribonacci-number) |
 | [2409-count-days-spent-together](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/2409-count-days-spent-together) |
 ## String
 |  |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [1137-n-th-tribonacci-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1137-n-th-tribonacci-number) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [3665-twisted-mirror-path-count](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -281,4 +283,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0216-combination-sum-iii](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0216-combination-sum-iii) |
+## Memoization
+|  |
+| ------- |
+| [1137-n-th-tribonacci-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->
