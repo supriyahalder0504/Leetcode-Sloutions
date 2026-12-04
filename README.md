@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0724-find-pivot-index](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0735-asteroid-collision) |
+| [0746-min-cost-climbing-stairs](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0875-koko-eating-bananas](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0875-koko-eating-bananas) |
 | [0994-rotting-oranges](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0994-rotting-oranges) |
 | [1207-unique-number-of-occurrences](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1207-unique-number-of-occurrences) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0746-min-cost-climbing-stairs](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1137-n-th-tribonacci-number) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [3665-twisted-mirror-path-count](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/3665-twisted-mirror-path-count) |
