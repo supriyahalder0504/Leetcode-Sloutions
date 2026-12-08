@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0394-decode-string) |
 | [0399-evaluate-division](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0399-evaluate-division) |
 | [0649-dota2-senate](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0649-dota2-senate) |
+| [1143-longest-common-subsequence](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1143-longest-common-subsequence) |
 | [2390-removing-stars-from-a-string](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/2390-removing-stars-from-a-string) |
 | [2409-count-days-spent-together](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/2409-count-days-spent-together) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0790-domino-and-tromino-tiling](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0790-domino-and-tromino-tiling) |
 | [1137-n-th-tribonacci-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1137-n-th-tribonacci-number) |
+| [1143-longest-common-subsequence](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1143-longest-common-subsequence) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [3665-twisted-mirror-path-count](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -303,4 +305,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0062-unique-paths) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
