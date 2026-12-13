@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0136-single-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0198-house-robber) |
 | [0216-combination-sum-iii](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0216-combination-sum-iii) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0136-single-number) |
 | [0338-counting-bits](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0338-counting-bits) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/3882-minimum-xor-path-in-a-grid) |
