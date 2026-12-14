@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0136-single-number) |
 | [0338-counting-bits](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0338-counting-bits) |
+| [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Stack
