@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0072-edit-distance](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0072-edit-distance) |
+| [0208-implement-trie-prefix-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0394-decode-string](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0394-decode-string) |
 | [0399-evaluate-division](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0399-evaluate-division) |
 | [0649-dota2-senate](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0649-dota2-senate) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0208-implement-trie-prefix-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0208-implement-trie-prefix-tree) |
 | [1207-unique-number-of-occurrences](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1207-unique-number-of-occurrences) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2336-smallest-number-in-infinite-set](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/2336-smallest-number-in-infinite-set) |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0208-implement-trie-prefix-tree) |
 | [2336-smallest-number-in-infinite-set](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/2336-smallest-number-in-infinite-set) |
 ## Ordered Set
 |  |
@@ -324,4 +327,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1143-longest-common-subsequence) |
+## Trie
+|  |
+| ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0208-implement-trie-prefix-tree) |
 <!---LeetCode Topics End-->
