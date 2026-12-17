@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0198-house-robber) |
 | [0216-combination-sum-iii](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0216-combination-sum-iii) |
 | [0399-evaluate-division](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0399-evaluate-division) |
+| [0435-non-overlapping-intervals](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0435-non-overlapping-intervals) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0724-find-pivot-index](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0724-find-pivot-index) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0338-counting-bits) |
+| [0435-non-overlapping-intervals](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0435-non-overlapping-intervals) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0746-min-cost-climbing-stairs](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0790-domino-and-tromino-tiling](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0790-domino-and-tromino-tiling) |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0435-non-overlapping-intervals) |
 | [0649-dota2-senate](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0649-dota2-senate) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [2542-maximum-subsequence-score](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/2542-maximum-subsequence-score) |
@@ -246,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0435-non-overlapping-intervals) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1268-search-suggestions-system](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1268-search-suggestions-system) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/2300-successful-pairs-of-spells-and-potions) |
