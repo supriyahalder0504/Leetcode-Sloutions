@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0072-edit-distance) |
 | [0208-implement-trie-prefix-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0394-decode-string](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0394-decode-string) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0198-house-robber) |
@@ -329,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0046-permutations) |
 | [0216-combination-sum-iii](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0216-combination-sum-iii) |
@@ -349,4 +352,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0208-implement-trie-prefix-tree) |
 | [1268-search-suggestions-system](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1268-search-suggestions-system) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
