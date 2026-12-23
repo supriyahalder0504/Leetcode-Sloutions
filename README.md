@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0046-permutations) |
 | [0136-single-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0198-house-robber) |
@@ -329,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0039-combination-sum](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0046-permutations) |
 | [0216-combination-sum-iii](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0216-combination-sum-iii) |
 ## Memoization
 |  |
