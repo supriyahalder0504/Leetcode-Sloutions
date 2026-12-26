@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0198-house-robber) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0136-single-number) |
 | [0338-counting-bits](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0338-counting-bits) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
@@ -336,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0216-combination-sum-iii) |
 ## Memoization
 |  |
