@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0079-word-search) |
 | [0136-single-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0198-house-robber) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0072-edit-distance) |
+| [0079-word-search](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0079-word-search) |
 | [0208-implement-trie-prefix-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0394-decode-string](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0394-decode-string) |
 | [0399-evaluate-division](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0399-evaluate-division) |
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0079-word-search) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -149,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0079-word-search) |
 | [0994-rotting-oranges](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1254-number-of-closed-islands) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
@@ -339,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0079-word-search) |
 | [0216-combination-sum-iii](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0216-combination-sum-iii) |
 ## Memoization
 |  |
