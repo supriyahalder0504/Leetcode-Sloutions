@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0039-combination-sum](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0051-n-queens) |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Tree
 |  |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0162-find-peak-element](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0162-find-peak-element) |
 | [0374-guess-number-higher-or-lower](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0450-delete-node-in-a-bst](https://github.com/supriyahalder0504/Leetcode-Sloutions/tree/master/0450-delete-node-in-a-bst) |
